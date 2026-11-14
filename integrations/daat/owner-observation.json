@@ -1,0 +1,21 @@
+{
+  "schema": "koa.daat-owner-observation/0.1.0-local",
+  "subject": "DaAT 0.4.3 local review-handoff (not an owner-adopted profile)",
+  "repository": "Kristal-Integration-Pack",
+  "role": "integration_pack",
+  "authority": "read-only framework/diK/Kit interoperability observer",
+  "evidence_status": "OBSERVED_SNAPSHOT",
+  "markers": [
+    "VERSION",
+    "tools/v11_handoff.py",
+    "tools/v11_integration.py",
+    "contracts/v11-framework-pin.json"
+  ],
+  "read_only": true,
+  "prototype_consumer_adopted": false,
+  "ik_ingress_approved": false,
+  "canonical_write_authorized": false,
+  "publication_authorized": false,
+  "boundary": "Read-only inspection only; a valid DaAT prototype hash has no owner approval. Never invoke import-dik-catalog, select-v11-catalog or semantic promotion.",
+  "acceptance_gate": "Owner adopts a versioned DaAT input profile with producer/consumer tests and exact pinned refs before claiming a live cross-owner handoff."
+}

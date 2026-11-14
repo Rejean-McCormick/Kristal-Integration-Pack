@@ -1,0 +1,75 @@
+{
+  "format": "daat.kristal-review-handoff/0.1.0-prototype",
+  "handoff_sha256": "6286305fe5e2e10cb05692f44c9dd260d6b9932f2ecf5f7f25708da5e78fc794",
+  "ik_ingress_approved": false,
+  "owner_approval": null,
+  "owner_contract": null,
+  "preview_sha256": "27593ed553e3e8f722e33394b6cb97dd72dfc354e266c4701212f41a50ddf352",
+  "prohibited_effects": [
+    "mint_KQ_KP_KA_KS",
+    "activate",
+    "publish",
+    "write_owner_workspace"
+  ],
+  "publication_authorized": false,
+  "purpose": "synthetic-only",
+  "recipient_roles": [
+    "Kristalizer (review proposal)",
+    "diK (lexical/crosswalk proposals)",
+    "Kristal Authoring Kit (separate approved admission)"
+  ],
+  "rejected_or_deferred_count": 0,
+  "required_admissions": [
+    "source_custody_permission",
+    "authenticated_reviewer",
+    "reviewed_semantic_mapping",
+    "owner_adopted_versioned_contract",
+    "exact_framework_and_kit_pins",
+    "receiving_owner_validation"
+  ],
+  "review_sha256": "4a4be2b5beac85d6235adbe09f9c7e9e6f8e54b3f08c39528ed47910694dd301",
+  "reviewer_assertion_unverified": "reviewer-1",
+  "source": {
+    "family_id": "01",
+    "kind": "dataset",
+    "local_ref": "data.json",
+    "manifest_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "revision": null,
+    "rights": {
+      "asserted_by": "reviewer-1",
+      "classification": "internal",
+      "license_or_terms": "self-created",
+      "purpose": "synthetic",
+      "redistributable": false,
+      "tenant": "tenant-s",
+      "valid_until": null,
+      "verification": "user_assertion_only_not_owner_authorization"
+    }
+  },
+  "source_data_copied": false,
+  "state": "offline_noncanonical_review_transfer_not_approved_ingress",
+  "submitted_candidates": [
+    {
+      "candidate_id": "cand-f6d352f147771748a40effaef862633aba67c0586da7df85a65f77273cc9d37e",
+      "evidence_id": "ev-636617e7962eb8a39fe3e1b6174767e49f0fbbc6ee41c8c3037eae8d1d514d9d",
+      "external_identifiers_unreviewed": {
+        "id": "reference-1"
+      },
+      "proposed_arketypes": [
+        "ARK-05",
+        "ARK-01",
+        "ARK-06"
+      ],
+      "record_type": "record",
+      "review_reason": "Synthetic source checked",
+      "semantic_identity": null,
+      "source_anchor": {
+        "kind": "json_pointer",
+        "location": "/row/0"
+      },
+      "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "submitted_count": 1,
+  "unreviewed_count": 0
+}
