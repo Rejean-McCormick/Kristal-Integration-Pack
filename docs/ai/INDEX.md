@@ -1,0 +1,38 @@
+<!-- kOA Doc Server · Docs IA · lot 02 · rédaction dérivée d’une capture, à valider par le propriétaire -->
+# Navigation IA — Kristal-Integration-Pack
+
+**Rôle observé :** Adaptateurs de lecture et relais contrôlés entre Framework v11, diK, Kit et consommateurs historiques.
+
+**Autorité :** Le Pack produit des vues dérivées; Framework, diK et propriétaires conservent leurs autorités.
+
+**Provenance :** `SmartDump_20261120_221507.zip` → `Kristal-Integration-Pack_Code_snapshot.zip` (20 novembre 2026). Cette capture ne prouve ni la présence actuelle du dossier Windows, ni un déploiement, ni une qualification.
+
+## Ordre de lecture fondé sur les sources
+
+1. [`README.md`](../../README.md) — source propriétaire présente dans le snapshot.
+2. [`docs/QUALIFICATION.md`](../../docs/QUALIFICATION.md) — source propriétaire présente dans le snapshot.
+3. [`docs/QUALIFICATION_030_ALPHA1.md`](../../docs/QUALIFICATION_030_ALPHA1.md) — source propriétaire présente dans le snapshot.
+4. [`docs/QUALIFICATION_V11.md`](../../docs/QUALIFICATION_V11.md) — source propriétaire présente dans le snapshot.
+5. [`docs/ALIGNMENT_V10.md`](../../docs/ALIGNMENT_V10.md) — source propriétaire présente dans le snapshot.
+6. [`docs/ALIGNMENT_V11.md`](../../docs/ALIGNMENT_V11.md) — source propriétaire présente dans le snapshot.
+7. [`docs/BRANCH04_FINAL_READ_CHAIN.md`](../../docs/BRANCH04_FINAL_READ_CHAIN.md) — source propriétaire présente dans le snapshot.
+8. [`docs/C5_KOMPILER_08.md`](../../docs/C5_KOMPILER_08.md) — source propriétaire présente dans le snapshot.
+
+## Pour une intervention IA
+
+1. Définir le changement envisagé et relire les documents propriétaires ci-dessus.
+2. Vérifier les contrats et versions du lecteur, qualifier la vue en lecture seule, exercer les cas de refus et les tests d'intégration.
+3. Identifier les tests de la révision locale et préserver les traces avant de proposer une modification.
+4. Présenter les limites de couverture et demander l’accord du propriétaire avant une opération à effet.
+
+## Limites à ne pas perdre
+
+- v11 reste opt-in; aucune conversion silencieuse, ni publication, ni approbation lexicale.
+- L’overlay ne certifie pas le produit et n’autorise pas une écriture distante.
+- Les contrats et `AGENTS.md` propriétaires priment sur cet index dérivé.
+- Le Framework Kristal v11 est une cible documentaire facultative; toute adoption exige un profil explicitement épinglé.
+
+## Aides complémentaires
+
+- [`AI_CONTEXT.md`](AI_CONTEXT.md) — workflow et frontières de confiance propres au dépôt.
+- `PROFIL_INGENIERIE.md` — facultatif, mesuré par RepoSurveyor sur le checkout local avec confirmation.

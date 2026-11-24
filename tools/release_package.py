@@ -13,7 +13,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 OMIT_DIRS = {'.git','__pycache__','.pytest_cache','.mypy_cache','dist','build','node_modules','.venv'}
-OMIT_FILES = {'MANIFEST.sha256.json'}
+OMIT_FILES = {'MANIFEST.sha256.json', 'SMARTDUMP_INDEX.txt'}
 
 
 def files():

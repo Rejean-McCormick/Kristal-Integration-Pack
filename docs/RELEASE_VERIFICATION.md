@@ -39,3 +39,9 @@ python tools/verify_manifest.py
 ```
 
 Le Pack ne contacte pas Wikidata ni les hôtes Konstellation lors de ces tests et n'effectue aucune installation. L'exécution de la CI distante, la qualification de Kompiler réseau et le navigateur final restent séparés.
+
+## Snapshot manifest reconciliation (2026-11-23)
+
+`SMARTDUMP_INDEX.txt` is a **capture-generated index** (it includes a snapshot timestamp and file sizes), not a stable release source. Its contents change between SmartDump runs even when the Integration Pack code has not changed. It is therefore excluded from both the source release manifest and the ZIP produced by `tools/release_package.py`; this is **not** an exemption for actual source files. `SNAPSHOT_INDEX.txt` remains tracked as a repository file.
+
+The manifest is regenerated from the remaining exact source bytes. Both `python tools/verify_manifest.py` and `python tools/release_package.py verify` must pass **without disabling either checker**. The checks are local byte integrity checks, not proof of a deployed or approved release. A generated SmartDump index may still exist in the working directory and is allowed to vary; its omission does not change Kristal or owner contracts.
