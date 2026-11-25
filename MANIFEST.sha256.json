@@ -1,4 +1,5 @@
 {
+  ".gitattributes": "3ee0e385f1ec8b7559caede92909e1400f93179989e8e4fcaccf87a73ffd1349",
   ".github/workflows/ci.yml": "72f58d0ca2144997b76683e6195a04d85a7cfed97af8df9a3f59f6b1c204981d",
   "AGENTS.md": "dfe7c59ff6e76f5fa637bdea0c09a5e53987a4aa711b5a58ec4b2fdf37617771",
   "CHANGELOG.md": "1d6b0151a2f595528e5c88c59553b5f45b39448d73c7fffaa083a6880e6b8bd0",
