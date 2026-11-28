@@ -1,6 +1,13 @@
 <!-- kOA Doc Server · Docs IA · lot 02 · rédaction dérivée d’une capture, à valider par le propriétaire -->
 # Navigation IA — Kristal-Integration-Pack
 
+<!-- kOA-multilingual-resume-20261128:begin -->
+## Reprise production multilingue — lire en premier (28 novembre 2026)
+
+Lire le [guide de reprise daté](REPRISE_PRODUCTION_MULTILINGUE_2026-11-28.md) **avant toute intervention sur les langues ou les articles** : parcours natifs, registres et orchestrateur Spek, preuves privées Agriculture FR/EN, écarts restants. Les états précédents sont historiques; les contrats propriétaires prévalent. Réutiliser avant de développer; vérifier la lacune réelle. Aucune admission, activation ou publication automatique.
+<!-- kOA-multilingual-resume-20261128:end -->
+
+
 **Rôle observé :** Adaptateurs de lecture et relais contrôlés entre Framework v11, diK, Kit et consommateurs historiques.
 
 **Autorité :** Le Pack produit des vues dérivées; Framework, diK et propriétaires conservent leurs autorités.

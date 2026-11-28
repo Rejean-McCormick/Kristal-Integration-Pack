@@ -1,5 +1,12 @@
 # Integration Pack — responsabilités et règles de sécurité
 
+<!-- kOA-multilingual-resume-20261128:begin -->
+## Reprise production multilingue — lire en premier (28 novembre 2026)
+
+Lire le [guide de reprise daté](docs/ai/REPRISE_PRODUCTION_MULTILINGUE_2026-11-28.md) **avant toute intervention sur les langues ou les articles** : parcours natifs, registres et orchestrateur Spek, preuves privées Agriculture FR/EN, écarts restants. Les états précédents sont historiques; les contrats propriétaires prévalent. Réutiliser avant de développer; vérifier la lacune réelle. Aucune admission, activation ou publication automatique.
+<!-- kOA-multilingual-resume-20261128:end -->
+
+
 - Cible de lecture : Framework v11 **11.0.0-draft.4** verrouillé avec SHA-256. Ne jamais affaiblir `verify_framework` ni accepter un checkout inattendu.
 - `tools/v11_integration.py` produit uniquement des projections dérivées; les termes restent dans `presentation`, jamais dans KQ/KP/KA/KS.
 - `tools/v11_handoff.py` vérifie des échanges **en lecture seule** ; il ne doit jamais lancer `import-dik-catalog`, `select-v11-catalog`, des migrations ou des routes HTTP d'autorité.
