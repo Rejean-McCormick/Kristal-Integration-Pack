@@ -1,2 +1,11 @@
 * text=auto eol=lf
 /GitSink.bat text eol=crlf
+
+# BEGIN GITSINK OVERLAY 9.1
+*.py text eol=lf
+*.pyw text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+# END GITSINK OVERLAY 9.1
