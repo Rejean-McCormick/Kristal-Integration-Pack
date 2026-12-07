@@ -20,16 +20,9 @@ def require(v,msg):
 def private(obj): return obj.get('publication_authorized') is False and obj.get('canonical_admission') is False
 
 def select(row):
-    require(row.get('scope')=='EXTERNAL_REFERENCE_ONLY' and row.get('publication_authorized') is False,'Observation not private')
-    l=row['requested_locale']; s=row['selected_external_observation']
-    if s is None:
-        require(row['selection_status'] in {'NO_PREFERRED_LABEL','IDENTITY_NOT_FOUND','MULTIPLE_TERMS_NO_AUTOMATIC_PREFERENCE'},'Unknown missing status')
-        return {'status':row['selection_status']}
-    source=s['source']; term=s['term']; effective=s['locale']
-    require(source in SOURCES and isinstance(term,str) and bool(term.strip()),'Invalid external term')
-    require((effective==l and source!='V6_DISPLAY_FALLBACK' and s['italic'] is False) or (effective=='en' and effective!=l and source=='V6_DISPLAY_FALLBACK' and s['italic'] is True),'Unexpected observation locale')
-    require(row['selection_status']==source+'|'+('EXACT' if effective==l else 'FALLBACK'),'Observation status mismatch')
-    return {'status':row['selection_status'],'source':source,'term':term,'locale':effective,'italic':s['italic']}
+    # Shared diK consumer contract. diK source is pinned by --dik before main reads rows.
+    from dik.private_lexical import select_observation
+    return select_observation(row)
 
 def dataset_id(topic):
     # Alias only the documentary candidate transport ID, not semantic IDs or paths.
