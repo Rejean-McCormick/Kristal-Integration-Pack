@@ -1,3 +1,11 @@
+<!-- koa-c1-docs-20261207:begin -->
+## 2026-12-07 — Consolidation locale et documentation (sans changement de version)
+
+- Adaptation privée des observations diK et des graphes natifs validés pour le lecteur Konstellation ; pas de nouveau canon.
+- [Mode d’emploi IA, preuves et limites](docs/ai/USAGE_C1.md).
+- Les qualifications indépendantes et autorisations de publication ne sont pas acquises.
+<!-- koa-c1-docs-20261207:end -->
+
 # Changelog
 
 ## 0.3.0-alpha.1 — 2026-10-17 — Framework v11 draft.4 et échanges diK/Kit

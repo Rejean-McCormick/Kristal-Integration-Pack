@@ -1,3 +1,8 @@
+<!-- koa-c1-docs-20261207:begin -->
+> **Actualisation opérationnelle — 7 décembre 2026 :** Adaptation privée des observations diK et des graphes natifs validés pour le lecteur Konstellation ; pas de nouveau canon.  
+> **Point d’entrée actuel :** [Guide d’utilisation pour les humains et les IA](ai/USAGE_C1.md) — commandes, interfaces, choix du périmètre, preuves et limites. Lire ce guide avant de suivre une procédure ancienne. Les états datés, anciens bilans et consignes de reprise ci-dessous restent des archives lorsqu’ils décrivent une situation antérieure ; les contrats, pins, verrous et preuves propriétaires restent applicables. Cette actualisation ne confère aucune qualification indépendante ni autorisation de publication.
+<!-- koa-c1-docs-20261207:end -->
+
 # diK alpha.7 → Integration Pack 0.3 → Authoring Kit draft.4 (lot 1 candidate)
 
 > **Mise à jour documentaire du 27 octobre 2026.** L'Authoring Kit **`4.0.0-draft.4`** est désormais le candidat lot 1 selon [`LOT1_KIT_ALIGNMENT.md`](LOT1_KIT_ALIGNMENT.md), avec le même verrou Framework `11.0.0-draft.4` annoncé. Les essais croisés enregistrés le **17 octobre 2026** concernaient **l'Authoring Kit `4.0.0-draft.3`**, pas draft.4. Le snapshot du Pack ne contient ni le code du Kit draft.4 ni de nouvelle preuve de qualification croisée. Les étapes d'adoption ci-dessous restent des exemples **à vérifier sur le Kit autorisé**.

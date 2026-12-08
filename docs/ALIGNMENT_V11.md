@@ -1,3 +1,8 @@
+<!-- koa-c1-docs-20261207:begin -->
+> **Actualisation opérationnelle — 7 décembre 2026 :** Adaptation privée des observations diK et des graphes natifs validés pour le lecteur Konstellation ; pas de nouveau canon.  
+> **Point d’entrée actuel :** [Guide d’utilisation pour les humains et les IA](ai/USAGE_C1.md) — commandes, interfaces, choix du périmètre, preuves et limites. Lire ce guide avant de suivre une procédure ancienne. Les états datés, anciens bilans et consignes de reprise ci-dessous restent des archives lorsqu’ils décrivent une situation antérieure ; les contrats, pins, verrous et preuves propriétaires restent applicables. Cette actualisation ne confère aucune qualification indépendante ni autorisation de publication.
+<!-- koa-c1-docs-20261207:end -->
+
 # Alignement Kristal Framework v11 / diK / Authoring Kit — Integration Pack 0.3.0-alpha.1
 
 **Statut :** adaptateur de lecture v11 en candidat, **non publié dans Konstellation**. Ce travail étend le Pack 0.1.0-alpha.2 en conservant le pont Kompiler historique v6/v10, son installateur et ses garanties. Il ne change ni l'autorité sémantique ni les règles d'accès des applications hôtes.

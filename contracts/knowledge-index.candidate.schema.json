@@ -1,0 +1,9 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Private derived knowledge index candidate",
+ "type":"object","additionalProperties":false,
+ "required":["format","publication_authorized","semantic_authority","reader","source_sha1","catalog_sha256","locales","maps","shards"],
+ "properties":{
+ "format":{"const":"koa.knowledge-index/1"},"publication_authorized":{"const":false},"semantic_authority":{"const":false},"reader":{"enum":["light","kon"]},"source_sha1":{"type":"string","pattern":"^[a-f0-9]{40}$"},"catalog_sha256":{"type":["string","null"],"pattern":"^[a-f0-9]{64}$"},"locales":{"const":["fr","en","es","it","fi","de"]},"maps":{"type":"object","additionalProperties":{"$ref":"#/$defs/descriptor"}},"shards":{"type":"object","additionalProperties":{"$ref":"#/$defs/descriptor"}}},
+ "$defs":{"descriptor":{"type":"object","additionalProperties":false,"required":["path","sha256","bytes"],"properties":{"path":{"type":"string","pattern":"^(index|map-[a-z0-9_-]+|q-[0-9]{3})\\.json$"},"sha256":{"type":"string","pattern":"^sha256:[a-f0-9]{64}$"},"bytes":{"type":"integer","minimum":1,"maximum":33554432}}}}
+}

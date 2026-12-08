@@ -1,0 +1,313 @@
+{
+  "format": "koa.native-light-pins/1",
+  "datasets": {
+    "aerospace": {
+      "graph_sha256": "5a04050adf606a79ce604b7ad575a0dfaf78f9c3f1685630bb54d6a1b2741286",
+      "catalog_sha256": "c6f4202c43714fdc87edc1630721de0993362bfb685033c0f07a2ef71ab43038"
+    },
+    "agriculture": {
+      "graph_sha256": "d35ac9409c2457b1bcc7e60a697e5b05863d52498cfae8d8a5a8aad8de325026",
+      "catalog_sha256": "70a05c450635d7eae4657bfc4b7702eeeaaa396b213b7922b2ed2391771636a3"
+    },
+    "ai": {
+      "graph_sha256": "988a7f69dad9da1396285542eca0f8d522dfc067b11c5a8e7643cf47b076f1b3",
+      "catalog_sha256": "3b32aa2f77f8e71feb03721ba7b2411aedeadad7eb13e80bbe9951a6501aca3b"
+    },
+    "anthropology": {
+      "graph_sha256": "deed646df0c298e7d1f092d959d2fb2ebbb1bce266aef0d9bea7a904c2577105",
+      "catalog_sha256": "9d38c9006e6fcf7a9e5827f624ca3836e1a6b860138ad1a26a11b24249bb5060"
+    },
+    "architecture": {
+      "graph_sha256": "9b78c561bfe204544c22e2878cf30349f6331d1c4d49feec1f0f5c748ea69378",
+      "catalog_sha256": "bd213cfdc854cfcd204f0934dede024d0407d4282cb4df73d2baea1e7b26b11e"
+    },
+    "astronomy": {
+      "graph_sha256": "5cd57575160bf6c576ee45d01e49d4fb52e10381a6621f1038634ca0e248da31",
+      "catalog_sha256": "1c12deeef20613801b7581a9f7433a1721924e6075d3b666207b6515081b711d"
+    },
+    "atmosphere": {
+      "graph_sha256": "b18ade360d4c05e3e1fb25d73a7d6c85e1082a2cfde6c84ffb26281c0ea584b4",
+      "catalog_sha256": "878375d5cd50b428c03b6e5d04daa6f05fe8ffdc20c2c95d3a4b55518cc061fe"
+    },
+    "bible": {
+      "graph_sha256": "f04f8cd0cfa0b072be57c3f76f24c0c0ed6cc776319b3f5f519e0d8360b4bd60",
+      "catalog_sha256": "5cbb1f1fea382151572dddd97eaf5ed19d3a86ccf88fd9138943b5eb625ee8b3"
+    },
+    "biodiversity": {
+      "graph_sha256": "44651d519d28ce0dff8be436e88adf4897a0f28d001dbb6fae117ce8a7b19157",
+      "catalog_sha256": "f812053a288ad48bee648a18eb9267b454c7e9745c7622df25c4a4374f8db1a3"
+    },
+    "biology": {
+      "graph_sha256": "5f5e34d23229603f24ba15aeae721d6361a98cb26a6af9636d61f2048b264553",
+      "catalog_sha256": "3a6da80b96aeef4f32b46eb118070d90f0452bb2af0e26d39aa20960f03731f9"
+    },
+    "cartography": {
+      "graph_sha256": "191e665b16a4f1123e57fce6cad4183c3683f9af6341c9a33ebb73e5860e6a21",
+      "catalog_sha256": "93804518165b540ac362388af76b4d7e180186a5fbe15313b54a276725ff6d1f"
+    },
+    "chemistry": {
+      "graph_sha256": "c587520afccbc667e183dc0c17a8b7d8617ef24d48a9bbb1dd49110cba3ae177",
+      "catalog_sha256": "e6270063c60712ec87717847f84ec857dbf06d9781ea4e3f49a950effd0e00e5"
+    },
+    "climate": {
+      "graph_sha256": "8d769bf99f88148912b4426cdbe41ad3c1376758a44a7789a8959406be58f2fe",
+      "catalog_sha256": "7b5a534836159768d48334558b504b60fae28d04a61f2368f9e889c1094f0c8d"
+    },
+    "computing": {
+      "graph_sha256": "9c5de402c54f96fd928bb67c861dcdda866518aa1ea7dc38cd67fc922f79b5a7",
+      "catalog_sha256": "5ce7e8b1165f50a0046f1b940692718ad14f8acb65d879b26ea1fa04580a29e6"
+    },
+    "cosmology": {
+      "graph_sha256": "a49267c9e5468a973018d5d20254bc1ec85a006173616fb1500923a42389a497",
+      "catalog_sha256": "255e67c325024b4623b46e0af22dec82ca2a46a2be2ca3c5e06d78c6545627fc"
+    },
+    "demography": {
+      "graph_sha256": "eee70e1b48333c26478ceee02664f4164b651a86fc1d6ff77a307e9ca954534c",
+      "catalog_sha256": "a0f1e52fca1a673a31348494aed57db5df313b93e2b758e9a38e788c412085b0"
+    },
+    "disasters": {
+      "graph_sha256": "6e0bd1da4c939f0c05a64c16f4384fbf0cab71d986e124dd2b18cc7e904b3e3d",
+      "catalog_sha256": "ed3046491fd74094413d6410fc3c075d8a342b1788167dacd454eb2b6be1a7e2"
+    },
+    "earth": {
+      "graph_sha256": "c929c34d19e0a9b6f862385e18724489c22a72152b4676958444339abf020deb",
+      "catalog_sha256": "b5c5bada64dd44680cdb9692cc419cca27816100c34fdf1328c6e4eb1e572ac6"
+    },
+    "ecology": {
+      "graph_sha256": "766529db593bcc888d7e9142c5b8a62ffa1cd73b50bfde3d91a3f57ea973bcb6",
+      "catalog_sha256": "86afc52d31c4d1d8e5f406d358ee0d7143dca5e50571479ec89d0ec0375056e4"
+    },
+    "economics": {
+      "graph_sha256": "b94ee22636766958060f581fa06878563dd42d5d99194152c07d46d9c9ad833c",
+      "catalog_sha256": "f39a4fcf2e38be061fe3a5eababded7e4c75ca7fac99355285a21e51b6c47a8d"
+    },
+    "energy": {
+      "graph_sha256": "a82b016bca5fcfc96a96b3b0398efd0eeac7abde5ec85479132626abf42066ef",
+      "catalog_sha256": "2c97253a23775fc2b1d4a734aaa21b4f4f06b568bc0ed757bcbde122c38b4f8a"
+    },
+    "epistemology": {
+      "graph_sha256": "b8cb0e155da06ab182a7ba1ecd8eb4c960c9a844ae9c8fe93f2f527a38b82c29",
+      "catalog_sha256": "8e430e19c22adee7218e6185c38aabeb77662eb2a396903af812b71f79af301c"
+    },
+    "ethics": {
+      "graph_sha256": "0896517e90799a10beff460f622cfbf24a9712ed6b47097e0c85911a8216aa49",
+      "catalog_sha256": "5658c66f8be3dd62d7ad391ebd3e4d46ffd1610c73f6955db72869f1396a0ae1"
+    },
+    "evolution": {
+      "graph_sha256": "cc8eae802199f46eb71cb23003002ea57e3f2413091488589872917e70c4ad4f",
+      "catalog_sha256": "e991eb25d218c6c10c88a1fea17fd7a86459042f68664274eadeaa5b566c252c"
+    },
+    "finance": {
+      "graph_sha256": "548e2cb8858e8a95af707dc81a12c51781473a815fe15c3d6cabee29f866b7d2",
+      "catalog_sha256": "b8cfe89ad92414e7d9b414c477f2302f2102f9e09d1da59908307d583037cfbb"
+    },
+    "foodbrands": {
+      "graph_sha256": "a068d67eb35de7ad1530079f118e9edee0a875c5f0c6391e5bf599bbc1b67c86",
+      "catalog_sha256": "b8ccf60ba1c583a3b96169e78d3cf1cb379f6e4afc068df8c17db969c093e499"
+    },
+    "foodscience": {
+      "graph_sha256": "7fabc655d3acd70deb4bbc025a1735f5fd2f66e9d582bd0d1664a7a98ab7ba12",
+      "catalog_sha256": "12f38e1531fcbd8865853bf1034fe96519f1c4d921c8749e4d836b9e85b19745"
+    },
+    "forestry": {
+      "graph_sha256": "b97efde118ced58fa3a03451185505a3a4e51424fd61eeb9821e2bfcc0206ffc",
+      "catalog_sha256": "bea3f34a20c6a599cfab366116bd4c359bdf3f864fef1b5f2ec721f35332c823"
+    },
+    "fungi": {
+      "graph_sha256": "f316bfc12380b647f4d9c97e6febd702a63752a8c2c922b379e78edf67a7c8e5",
+      "catalog_sha256": "33767062d33951b71a90bf6732e37c5f4a9a44803e51a4bc41bdca9c49a70aa5"
+    },
+    "genetics": {
+      "graph_sha256": "76a6002823a37f81fe7701cde9de1db503109a8d764ccddba0fbf453703d1788",
+      "catalog_sha256": "eaa8c69be147a2247a1198e5123d2115aa4a921db5c5461d4794b9f1905b6faa"
+    },
+    "geographyspace": {
+      "graph_sha256": "da069c570c361ae022fd81fc281cf8580441c3da1cf6e62134fbd253e8cb51e6",
+      "catalog_sha256": "0fdcf505ebb0928887c0066bb9260ae5331ecafa3bbf6ca39a70dc40c9d27b2a"
+    },
+    "geology": {
+      "graph_sha256": "34bb7fb302fca3611f26958ec430a2687baface6679f0ebb6514fb35a61d4bcd",
+      "catalog_sha256": "fcdf433d18bd0be86f8db8c514df277b2fa8e76923509803e66145ad94a36724"
+    },
+    "governance": {
+      "graph_sha256": "1645432082c5d97f25b60caf106744972361f5ec3f28bcb474c7257e74df93dd",
+      "catalog_sha256": "329b429c2fbff2c9efacbb04f14f045b922e8edc39eff1f78ee6cbda60536789"
+    },
+    "history": {
+      "graph_sha256": "4b83c7ce7263c4a2fc21bf75b0ab1eeea4856277c9e101f3b5398f99c34c633c",
+      "catalog_sha256": "5bef0b84fcfcbe4417dbdb9b705a891ea787b2ad6a813f5169b64419a97b84fc"
+    },
+    "historytech": {
+      "graph_sha256": "c1698feb32876e5e2b896a3b657c28b8f5bcf564e893d97099f39b31123757f0",
+      "catalog_sha256": "bef65ba3d9d2cd3cb6e16e8c57a3e73242910118e7ccb39d41b28d208cf33139"
+    },
+    "humanbody": {
+      "graph_sha256": "62375e3d6cd483f0e71a2298f756cd601f3b33ab9e2dd936cd32a0a4585dd1d9",
+      "catalog_sha256": "3bdb94818af6643fc19111f3e5eb30de86d55bd4af46b44d69779d38d024ec40"
+    },
+    "hydrology": {
+      "graph_sha256": "cf894eb5214e498a0713679609eb3f24a23629de7d6cee450113dc7bbee1ec60",
+      "catalog_sha256": "7820bd590419f8d4feab999bcc1bdc7ddc203a43b7ee84416cf0a89f0a5f7167"
+    },
+    "infrastructure": {
+      "graph_sha256": "b9a3b8f396445d0bc45071b8088d348453846c56a5842f0ac2f66bc57782d2bc",
+      "catalog_sha256": "3fa2ef54bba0f4802443b469e62213bf33f257199f843d1e39db0dfafffeb3b1"
+    },
+    "internet": {
+      "graph_sha256": "ac342838dfac9230dac7e536008903e3b27ecf8df650a4f732be526181e48134",
+      "catalog_sha256": "27cb888f75cc035297cfa0df2283c9e0300dd32cae1338a80358a295772ad3e6"
+    },
+    "law": {
+      "graph_sha256": "df67b08c0371035bc87ba0905d20e869872f7c8d67958e04b0ff7c3ffaa17ffb",
+      "catalog_sha256": "f161e13a80176afb106c2db80954ed00b0638c7ac1f41c3b0515d9f9d2888c27"
+    },
+    "linguistics": {
+      "graph_sha256": "42ec647e0fa939239868e5147fdcf7f81df8caf55bcca46a2f7cfb6354c11b51",
+      "catalog_sha256": "464ad119acb220e2ceaee492fc63adc719560d34421db4b7002fd1fa61f087ff"
+    },
+    "literature": {
+      "graph_sha256": "85abac7a4cdd606ffacc71263a02a932e9fa9f970e41cc06f8fd24eb73c87990",
+      "catalog_sha256": "28612e9c4169c497028f314e309b11d46e293a3ba0eaeef1809bca5bdc0e992d"
+    },
+    "maritime": {
+      "graph_sha256": "9108c441bc58849ac4e01e626ba719cf748065a913746439067f48237a13f8ea",
+      "catalog_sha256": "a6238f24d181cf8c50f3d51ecda9989bdffaf20dba4f1aeea7ae709ed7161916"
+    },
+    "materials": {
+      "graph_sha256": "4739089440e3cc6601c240d93a4323508009fd70d62fe27ac0892778a434b208",
+      "catalog_sha256": "3fda7aa05e550710125eb22737043797d142d13a5be105ec9d554a5edac83ecf"
+    },
+    "media": {
+      "graph_sha256": "b8ef5af70f5939515b853bf977b3263b3ff64143dd0de1eb485e52c02b4e473e",
+      "catalog_sha256": "dc02889712bbbe9203a9a5dc35726eaa0ec9ecd0c7ad48c7f384aaef4c89d4e7"
+    },
+    "medicine": {
+      "graph_sha256": "d7a3644dba05cf5dbdba2f775562ab6214957b6bd4abdc8e7ed9eb17439f6255",
+      "catalog_sha256": "cb0ec3bb5272630118eeac9d3818bcf1ddc6f8bf1b0a397d432b826d07740582"
+    },
+    "metrology": {
+      "graph_sha256": "91047a420b776e8a1b0075aaca9f9d9292a361ceefd8413795714e5170bb85b3",
+      "catalog_sha256": "795617b29b6e4afeb5805995a5e0323180652325e08c132e3c6106196ca061ae"
+    },
+    "microbiology": {
+      "graph_sha256": "0221001bbee3d51923c546a666279f434d48c27dd4bed8ac8d1a7af397b442aa",
+      "catalog_sha256": "50930b301a40f637477fa00bb79c0bbef8542a39af31ef8b20abce3e001738bf"
+    },
+    "mineralogy": {
+      "graph_sha256": "9e483dde23ce7769d2c9994f24f431ff333f77b329f5f6e6e824863d41b07064",
+      "catalog_sha256": "8ff192901eea50b1608642df075e3a66f3115b5dd54da7c6163b80bd97cde5b2"
+    },
+    "music": {
+      "graph_sha256": "38756936be9883f39f3c40ac6f5064b40a41f0d0686498942ebf5940b4de583a",
+      "catalog_sha256": "c152061277cacdd231fa8d4e56e393dd04728ed72e965235bbc08ad07e36a23f"
+    },
+    "mythology": {
+      "graph_sha256": "31ffdeb76da2b9d4c0ee75152ff2e09c5487c0339bdd77c2a298d82ee6ac3ae8",
+      "catalog_sha256": "a03dd7de92690ed14b4fec6cba5aba5cf25368d821b1bac1075e73c10dc17c18"
+    },
+    "naturalhazards": {
+      "graph_sha256": "8ee3992ab8b53d9985859dca1d4f39005e6b86dff2a260d4ae16cbb74f44e0fe",
+      "catalog_sha256": "d61c2fb4aa0c2f311bc99aee49996e0dee690aa5cbfeb8ab34b76261447e2dfb"
+    },
+    "neuroscience": {
+      "graph_sha256": "fc41ddae3e123a46c98a2d968e2625349fc070fea62ef773abf49caa86c4a2f1",
+      "catalog_sha256": "2849031401528351f4db833cfdf3a7134d4d368632613f9c2f33aa2fe7daa2cd"
+    },
+    "nutrition": {
+      "graph_sha256": "17b9ca708c97d7357ca0ed2f64b800fe2988a3c8d6d4716e79427d7e87ba7118",
+      "catalog_sha256": "5aebec71a807ab1553d5402ffc8b9462845732f73bd6d2849ff25a1d082f1a73"
+    },
+    "ocean": {
+      "graph_sha256": "15ae9c4a31f44878bf5b249e125380a8b129ab4c7cc051afa1937c690bc3b187",
+      "catalog_sha256": "8d0751988330d86c2819d419d0daf11b3a2084637e9ccfde065068945594b331"
+    },
+    "organizations": {
+      "graph_sha256": "e2432d67cd80f3773bdd85851bd2f4ae04f0c7bf01e3b13d194290c96685c705",
+      "catalog_sha256": "8f6a0fbb2b944b15c37df57e08ec5d9702063d04b9ce63fee80919390a00c7f2"
+    },
+    "paleontology": {
+      "graph_sha256": "2ddb80e692e5ac55b1a19c64693ef856d2c176fb2dcd9e8097cf60388772ab38",
+      "catalog_sha256": "2cce3fb67efd774739ac8c8e191397809e898d1bf89edb2333a2c457923f3398"
+    },
+    "pharmacology": {
+      "graph_sha256": "2e385a7023fe439501f2f9efe3a4dc4e7b0dbfbd5abd0dc7c975655dff165619",
+      "catalog_sha256": "488a60c83a93e3035f2773d5c54c48a9e81e29ac5d0b8f0a89e73404e20d3620"
+    },
+    "philosophy": {
+      "graph_sha256": "dee1fc0b5df864c67697ce6cd5571e3dab900f51086c33bab51e6959ce8bfb5e",
+      "catalog_sha256": "1e68ccadb58d51550dfaa42c800c17150e77001f10af1b0a01e96164b45a422d"
+    },
+    "physics": {
+      "graph_sha256": "61e71e542ed50785c9acb342654fdf6c071f699a1aa005bdb1411c3556a0840a",
+      "catalog_sha256": "72b67c41637ca7a1d33a3145f8e37aebafe68fbaebe3a3a51a11e68aec15aaac"
+    },
+    "publichealth": {
+      "graph_sha256": "70160330ded462333e8cc43d1d1a298c3e29e6fcc577d48f968a9feebf3dae64",
+      "catalog_sha256": "3c0bd829adbd45af877cf6f1a9bdd31d31712d96ea29ed90e3188664f0faa5c6"
+    },
+    "religion": {
+      "graph_sha256": "245e6a5490e45701d83a1dd0c2bad12612f891a7772aa4ac16831d5ce4f7b8de",
+      "catalog_sha256": "7072e1fe34485b8455bea1b768c5dcc64e85affb1c07ff91fa2acac267060f52"
+    },
+    "sociology": {
+      "graph_sha256": "d08406af6d87d28ad5f1c173013d40600d97d9e4188bd9c7f70ee2d99f7220a0",
+      "catalog_sha256": "1c9960bb610d67210d2c0186ea5b9cd764389376ea409b6c7b05351c88afe594"
+    },
+    "solarsystem": {
+      "graph_sha256": "4599f623d7026e2843ce28fc4efaba0bf09638c076926688f86a67dfe88e8d7b",
+      "catalog_sha256": "e7cd7334e886ec7f396c4bdc2b57036dffc760e31c72f0300ac332d68d69007d"
+    },
+    "sports": {
+      "graph_sha256": "945793890ed983586b8c0fa07b372cee7f5a9cafb53a9576d46ba3f81ddb52e6",
+      "catalog_sha256": "0dc31ea13de9a80cb3a2c59016cd7b84430accf18a2803aae8077eae96271ff4"
+    },
+    "technology": {
+      "graph_sha256": "1f6a50804006cb9350a66213b22d8d05b6bae362eb88454f5f5b38c09dfb62aa",
+      "catalog_sha256": "20aa35da37cceb2c5e031f1b2808f3f28b1b7d151f7797f18a9a156a5afbfee6"
+    },
+    "telecommunications": {
+      "graph_sha256": "afe594bb5fe136d29df8a533eb399778a74facb4963793b88cd6c3b54c6b273c",
+      "catalog_sha256": "bcee87793fc6f6f3a18eaad3d960f6de7b164ce834b5482510a440fb8a007adb"
+    },
+    "textiles": {
+      "graph_sha256": "f17dff5a5954a73f53203856cd0abdcbc12dfaf4394dcff2b263c41002f4e614",
+      "catalog_sha256": "6c3613bf8f6d4ccd05e125b2458bfdcda270ef5bf1873c3bff00f0c217b531cf"
+    },
+    "theatre": {
+      "graph_sha256": "20184207367da169b0555a12b9f2ac0143cfc886b0598f152e869446f421eff9",
+      "catalog_sha256": "90fbdbb949c7c7acfce82162c4347a18fac715d848a00a1136a952daf5388e0d"
+    },
+    "transportation": {
+      "graph_sha256": "c4109369e626dc6e6987ed81d94d175bee672324b3aa066322356a7539027bd6",
+      "catalog_sha256": "06a4860530e1129eb7526152dd2cf2d5adea5a5916e54205bad13c4aa3197710"
+    },
+    "urbanism": {
+      "graph_sha256": "2751a1e0738a7c0e6a6977871bd21662b9a3587c4548b86176e0fd4ce22daa04",
+      "catalog_sha256": "a5bed4e47a3423b634d538c8e2fd6606adf4a097b7166dfff9bd1a005a4f7c66"
+    },
+    "vaticanops": {
+      "graph_sha256": "8490c7e405ee7983983d1d82952a6d8cee2daab95a0a528e808bb12c787a8d75",
+      "catalog_sha256": "ce3d71e40c5e73f209afa10c11db8880e49c6507e76527bae720ecc6407c9692"
+    },
+    "veterinary": {
+      "graph_sha256": "ddc932f6691e2e2154d1c159e28e279f92258da3bc14423476975e7475b004cd",
+      "catalog_sha256": "a5da0901b7efebfbee0357928e739d19bd0cd42775f93f40e0013c45810e4301"
+    },
+    "virology": {
+      "graph_sha256": "142466e57c0a2680af8441921fdaf5804294c7bc400905ababbcbaeb77c8cde7",
+      "catalog_sha256": "33d85acc84f496a21c3fe14c72a101da31aa445a4c1199c87a53f2bdebab5c64"
+    },
+    "visualarts": {
+      "graph_sha256": "461d24671bc7d6c1907defa049a5e3428cad97dceebf026d1bc3b2761e76b340",
+      "catalog_sha256": "e7a60e4df4ba7db398e0eae0de56f6c512feff0bdebcd33f699c980f2c671a75"
+    },
+    "work": {
+      "graph_sha256": "d2e2341083df63eefb48258f4c19ddbec3506b307b216fb7da1cf1f8c3bd6bb0",
+      "catalog_sha256": "a4b280e4c7804f7a680ee83b061ecc34a741ccc6b4593714e3b97887714c4bdd"
+    },
+    "zoology": {
+      "graph_sha256": "44d927737e726cd356acc3621fcb7d5a4e8cbf4913a2451af15781c4cdf863f2",
+      "catalog_sha256": "21b9814695f5d21119144a3aff17eb121b44be05924878d12a9ee33093561972"
+    }
+  }
+}

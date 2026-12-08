@@ -1,3 +1,8 @@
+<!-- koa-c1-docs-20261207:begin -->
+> **Actualisation opérationnelle — 7 décembre 2026 :** Adaptation privée des observations diK et des graphes natifs validés pour le lecteur Konstellation ; pas de nouveau canon.  
+> **Point d’entrée actuel :** [Guide d’utilisation pour les humains et les IA](ai/USAGE_C1.md) — commandes, interfaces, choix du périmètre, preuves et limites. Lire ce guide avant de suivre une procédure ancienne. Les états datés, anciens bilans et consignes de reprise ci-dessous restent des archives lorsqu’ils décrivent une situation antérieure ; les contrats, pins, verrous et preuves propriétaires restent applicables. Cette actualisation ne confère aucune qualification indépendante ni autorisation de publication.
+<!-- koa-c1-docs-20261207:end -->
+
 > **Historique uniquement :** ce rapport concerne Integration Pack **0.2.0-alpha.1** avec Framework draft.3 et Kit draft.1. Pour la nouvelle version, consulter [QUALIFICATION_030_ALPHA1](QUALIFICATION_030_ALPHA1.md).
 
 # Qualification de la candidate 0.2.0-alpha.1 — édition 2026-10-16
