@@ -52,3 +52,7 @@ Lire le [guide de reprise daté](REPRISE_PRODUCTION_MULTILINGUE_2026-11-28.md) *
 
 - [`AI_CONTEXT.md`](AI_CONTEXT.md) — workflow et frontières de confiance propres au dépôt.
 - `PROFIL_INGENIERIE.md` — facultatif, mesuré par RepoSurveyor sur le checkout local avec confirmation.
+
+## Organisation-operations — candidate design review
+
+See [KU6 knowledge presentation](../KU6_KNOWLEDGE_PRESENTATION.md) for the distinction between PRF-25 usage guidance and the unchanged nineteen-entry Arketype structural contract. No new reader capability or qualification is claimed.

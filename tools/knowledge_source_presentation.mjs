@@ -1,0 +1,56 @@
+// KU6-C — pure private presentation, no DOM/network or semantic admission.
+import {presentationModel} from './knowledge_presentation_model.mjs';
+import {requestFor} from './knowledge_presentation.mjs';
+export const FORMAT='koa.private-knowledge-source-presentation/1';
+const FLAGS={publication_authorized:false,semantic_authority:false,semantic_equivalence_approved:false,canonical_mutation:false};
+const REVIEWS=['EXPLICIT_Q_REVIEW','ATTESTED_SID_REFERENCE_REVIEW','TEXT_OR_SID_REVIEW','CONTEXT_REVIEW','LEMMA_ONLY_REVIEW','NORMALIZED_LEMMA_ONLY_REVIEW','CONFLICT_OR_AMBIGUITY','NO_GLOSS'];
+const obj=x=>x!==null&&typeof x==='object'&&!Array.isArray(x), need=(x,m)=>{if(!x)throw new TypeError(m);}, arr=x=>{need(Array.isArray(x),'Expected source array');return x;};
+const str=x=>typeof x==='string'&&x.trim().length>0;
+const bare=x=>typeof x==='string'?x.replace(/^sha256:/,''):null;
+const digest=x=>typeof x==='string'&&/^(sha256:)?[0-9a-f]{64}$/.test(x);
+const flags=x=>need(obj(x)&&x.publication_authorized===false&&x.semantic_equivalence_approved===false&&x.canonical_mutation===false,'Private observation required');
+const same=(a,b)=>JSON.stringify(canon(a))===JSON.stringify(canon(b));
+const canon=x=>Array.isArray(x)?x.map(canon):obj(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canon(x[k])])):x;
+const ptr=(response,...path)=>({response,path});
+const fields=['translations','synonyms','antonyms','hypernyms','hyponyms','holonyms','meronyms','related','derived','form_of','alt_of','examples','forms','sounds','etymology_text','etymology_templates','tags','topics','raw_tags'];
+function fieldRefs(o,response,path){return fields.filter(k=>Object.hasOwn(o,k)).map(k=>({field:k,source:ptr(response,...path,k)}));}
+const text=(value,locale,locale_state,source,kind)=>({value,locale,locale_state,source,kind});
+function nativeGloss(g,path,response){need(obj(g)&&str(g.text)&&str(g.locale),'Invalid native gloss');return text(g.text,g.locale,'SOURCE_DECLARED',ptr(response,...path,'text'),'LEXICAL_GLOSS');}
+function lexicalView(l,response,path,expected,offset,limit,review){
+ flags(l);need(l.format==='dik.private-lexical-consultation/1'&&l.reader===expected.reader&&l.external_q===expected.q&&l.word_language===expected.locale&&l.mapping_policy===(expected.reader==='light'?'accepted_exact_only':'candidate_exact_only')&&l.state==='OBSERVATIONS_ONLY'&&digest(l.registry_sha256)&&obj(l.source_indices),'Invalid lexical context');
+ need(l.review_filter===review,'Review filter mismatch');const c=l.ku4c;flags(c);need(c.qid===expected.q&&c.lexical_context?.decisions_apply_to_terms_only===true,'Invalid KU4-C context');
+ const base=[...path,'ku4c'],seen=new Set();
+ const native=arr(c.native_senses).map((s,i)=>{flags(s);need(s.kind==='WIKIDATA_LEXEME_SENSE'&&/^L[1-9]\d*-S[1-9]\d*$/.test(s.sid)&&s.sid.startsWith(s.lid+'-S')&&['NATIVE_SENSE_ATTESTATION','NATIVE_SENSE_REVIEW_REQUIRED'].includes(s.qualification)&&!seen.has(s.sid),'Invalid or duplicate native sense');seen.add(s.sid);const p=[...base,'native_senses',i];return {kind:s.kind,sense_id:s.sid,lexeme_id:s.lid,qualification:s.qualification,glosses:arr(s.glosses).map((g,j)=>nativeGloss(g,[...p,'glosses',j],response)),lemmas:ptr(response,...p,'lemmas'),proof:ptr(response,...p,'proofs'),source:ptr(response,...p)};});
+ const external=arr(c.external_candidates).map((e,i)=>{flags(e);need(str(e.ili)&&e.qualification==='EXTERNAL_REVIEW_REQUIRED','External candidate required');const p=[...base,'external_candidates',i];const groups=['cygnet_definitions','oewn_context','omw_definition_fields'].map(k=>({field:k,items:arr(e[k]).map((g,j)=>{flags(g);const gp=[...p,k,j],loc=g.locale??null;need(loc===null||str(loc),'Invalid source locale');const vals=k==='omw_definition_fields'?arr(g.values):[g.text];return {kind:g.kind,qualification:'EXTERNAL_REVIEW_REQUIRED',texts:vals.flatMap((v,z)=>str(v)?[text(v,loc,loc===null?'NOT_VERIFIED':'SOURCE_DECLARED',ptr(response,...gp,...(k==='omw_definition_fields'?['values',z]:['text'])),'EXTERNAL_DEFINITION_FIELD')]:[]),source:ptr(response,...gp)};})}));return {ili:e.ili,qualification:e.qualification,groups,source:ptr(response,...p),proof:ptr(response,...p,'mapping_evidence')};});
+ const ks=arr(l.kaikki);need(ks.length<=limit,'Oversized page');need(l.next_offset===null||(Number.isInteger(l.next_offset)&&l.next_offset===offset+limit&&ks.length===limit&&l.next_offset<=1000000),'Invalid next offset');
+ const keys=new Set();const kaikki=ks.map((k,i)=>{flags(k);const r=k.review_evidence,s=k.original_sense,e=k.entry_context;flags(r);need(obj(s)&&obj(e)&&r.q===expected.q&&r.word_language===expected.locale&&e.lang_code===expected.locale&&str(e.word)&&str(r.edition)&&REVIEWS.includes(r.review)&&(!review||r.review===review)&&Number.isSafeInteger(r.source_id)&&Number.isSafeInteger(r.source_line)&&Number.isSafeInteger(r.sense_ordinal_zero_based)&&r.sense_ordinal_zero_based>=0&&digest(r.sense_sha256)&&digest(r.raw_line_sha256)&&k.gloss_locale===null&&k.gloss_locale_state==='NOT_VERIFIED'&&k.entry_context_is_sense_assignment===false,'Invalid Kaikki sense');const id=[r.source_id,r.source_line,r.sense_ordinal_zero_based].join(':');need(!keys.has(id),'Duplicate Kaikki sense');keys.add(id);const p=[...path,'kaikki',i],sp=[...p,'original_sense'],ep=[...p,'entry_context'];const glosses=['glosses','raw_glosses'].flatMap(f=>Array.isArray(s[f])?s[f].flatMap((v,j)=>str(v)?[text(v,null,'NOT_VERIFIED',ptr(response,...sp,f,j),f==='glosses'?'KAIKKI_GLOSS':'KAIKKI_RAW_GLOSS')]:[]):[]);return {id,lemma:e.word,word_language:expected.locale,edition:r.edition,pos:e.pos??null,review:r.review,q_state:r.q_state,glosses,sense_fields:fieldRefs(s,response,sp),entry_fields:fieldRefs(e,response,ep),entry_context_is_sense_assignment:false,qualification:'CANDIDATE_ONLY',source:ptr(response,...p),proof:ptr(response,...p,'review_evidence'),existing_evidence:k.existing_enrichment_evidence===null?null:ptr(response,...p,'existing_enrichment_evidence')};});
+ return {state:native.length+external.length+kaikki.length?'OBSERVATIONS_PRESENT':'NO_OBSERVATIONS_IN_LOADED_PAGE',native_senses:native,external_candidates:external,kaikki,term_decisions:ptr(response,...base,'lexical_context'),term_decisions_apply_to_terms_only:true,anchor:structuredClone(l.anchor),pagination:{offset,limit,review,next_offset:l.next_offset},absence_is_not_global:true};
+}
+// Only explicit language cells with known KU4-B status codes are surfaced. The
+// complete observation remains the source if the cell layout is not recognized.
+function encyclopediaView(e){
+ const o=e.observation,base=['encyclopedic','observation'];const locales=['fr','en','es','it','fi','de'];const states=['OBSERVED','ABSENT_IN_DUMP_ENTITY','MALFORMED_SOURCE','UNLOCATED'];
+ const layouts=['languages','sitelinks'].filter(k=>obj(o[k])&&Object.keys(o[k]).length>0&&Object.keys(o[k]).every(l=>locales.includes(l)&&obj(o[k][l])&&states.includes(o[k][l].state)));
+ const layout=layouts.length===1?layouts[0]:null;const cells=layout?locales.filter(l=>Object.hasOwn(o[layout],l)).map(l=>({locale:l,state:o[layout][l].state,source:ptr('knowledge',...base,layout,l)})):[];
+ return {state:o.state,mapping_status:e.mapping_status,article_content_verified:false,revision_equivalence_verified:false,language_cells:cells,language_cells_state:layout?'EXPLICIT_SOURCE_CELLS':'FULL_OBSERVATION_ONLY',source:ptr('knowledge',...base)};
+}
+function pageOptions(o={}){need(obj(o)&&Object.keys(o).every(k=>['offset','limit','review'].includes(k)),'Invalid page options');const offset=o.offset??0,limit=o.limit??10,review=o.review??null;need(Number.isInteger(offset)&&offset>=0&&offset<=1000000&&Number.isInteger(limit)&&limit>=1&&limit<=25&&(review===null||REVIEWS.includes(review)),'Invalid page options');return {offset,limit,review};}
+// Adapter must associate each response with the request and discard stale session/locale/identity/pages.
+// Embedded knowledge page defaults to KU5's 10/0/null. Separate lexical frame requires explicit request metadata.
+export function sourcePresentation(input,frames={},options={}){
+ need(obj(frames)&&Object.keys(frames).every(k=>['knowledge','resolve','bridges','lexical'].includes(k)),'Invalid frames');need(obj(options)&&Object.keys(options).every(k=>['knowledgePage','lexicalPage'].includes(k)),'Invalid presentation options');
+ const {lexical:lf,...base}=frames;const model=presentationModel(input,base);const kp=pageOptions(options.knowledgePage);let lp=null;
+ const c=model.responses.knowledge;const state=lf?.state;
+ if(lf!=null){need(obj(lf)&&Object.keys(lf).every(k=>['state','result'].includes(k))&&['READY','FAILED','UNAVAILABLE','ACCESS_DENIED'].includes(state),'Invalid lexical frame');need(state==='READY'?obj(lf.result):!Object.hasOwn(lf,'result'),'Invalid lexical frame payload');}
+ if(model.variant==='ACCESS_DENIED'||state==='ACCESS_DENIED')return {format:FORMAT,...FLAGS,reader:model.reader,identity:model.identity,state:'ACCESS_DENIED',model:null,lexical:null,encyclopedic:null,native:null,external:null,responses:null};
+ const result={format:FORMAT,...FLAGS,reader:model.reader,identity:model.identity,state:model.variant,model,lexical:null,encyclopedic:null,native:null,external:null,responses:{...model.responses,lexical:null}};
+ if(c){result.native={requested:c.native.requested_locale_definitions.map((d,i)=>text(d.text,d.locale,'SOURCE_DECLARED',ptr('knowledge','native','requested_locale_definitions',i,'text'),'NATIVE_DEFINITION')),other:c.native.other_locale_definitions.map((d,i)=>text(d.text,d.locale,'SOURCE_DECLARED',ptr('knowledge','native','other_locale_definitions',i,'text'),'NATIVE_DEFINITION'))};if(c.mapping){result.external={mapping_status:c.mapping.mapping_status,description:structuredClone(c.external.description),aliases:structuredClone(c.external.aliases),source:ptr('knowledge','external')};result.encyclopedic=encyclopediaView(c.encyclopedic);}}
+ if(lf!=null&&state!=='READY'){result.lexical={state,absence_is_not_global:true};return result;}
+ if(state==='READY'){
+  need(options.lexicalPage!==undefined&&c!==null,'Explicit page request and loaded card required');lp=pageOptions(options.lexicalPage);const x=lf.result;flags(x);need(x.semantic_authority===false&&x.format==='koa.private-gateway-lexical/1'&&x.reader===model.reader&&same(x.identity,model.identity)&&same(x.mapping,c.mapping)&&x.state===c.state,'Stale lexical response');
+  if(c.mapping===null){need(x.lexical===null,'Local-only lexical payload');return result;}
+  need(x.lexical?.registry_sha256===c.lexical.registry_sha256&&same(x.lexical.source_indices,c.lexical.source_indices)&&same(x.lexical.ku4c,c.lexical.ku4c),'Lexical generation mismatch');result.responses.lexical=structuredClone(x);result.lexical=lexicalView(x.lexical,'lexical',['lexical'],{reader:model.reader,q:c.mapping.external_id,locale:model.language.knowledge_locale},lp.offset,lp.limit,lp.review);
+ }else if(c?.mapping){result.lexical=lexicalView(c.lexical,'knowledge',['lexical'],{reader:model.reader,q:c.mapping.external_id,locale:model.language.knowledge_locale},kp.offset,kp.limit,kp.review);}
+ return result;
+}
+export function lexicalRequest(input,options={}){const {limit,offset,review}=pageOptions(options);const req=requestFor(input,'lexical',{limit,offset});if(review!==null)req.body.review=review;return req;}
