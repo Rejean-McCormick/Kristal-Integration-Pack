@@ -27,3 +27,7 @@
 Les tests ci-dessus ne prouvent PAS que les routes réelles de Konstellation, les politiques de lecture, l'exécution Kompiler C5 distante, l'installation GitHub, les migrations de Kristals historiques, un dump Wikidata massif ou 300 langues ont été qualifiés. Les contrôles du consommateur JavaScript sont structurels : seule la validation Framework épinglée traite les références et preuves canoniques. Toute intégration hôte exige une revue de son propriétaire et une nouvelle qualification de bout en bout.
 
 L'exécution regroupée de toute la suite Python avec l'environnement d'intégration activé a été interrompue dans l'environnement d'exécution ; les deux sous-suites (6 + 13 tests) ont ensuite été exécutées **séparément** avec succès. Il serait inexact de présenter le premier essai groupé comme réussi.
+
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **KU9 private qualification — 2026-12-11:** Private KU1–KU9 consultation, exact contextual identity, search, gateway and reader handoff. [Read the dated qualification record](KU9_PRIVATE_KNOWLEDGE_CHAIN_2026-12-11.md).
+<!-- koa-knowledge-update-ku9-20261211:end -->

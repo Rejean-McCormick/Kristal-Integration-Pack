@@ -10,6 +10,11 @@
 <!-- kOA Doc Server · Docs IA · lot 02 · rédaction dérivée d’une capture, à valider par le propriétaire -->
 # Navigation IA — Kristal-Integration-Pack
 
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **KU9 private qualification — 2026-12-11:** Private KU1–KU9 consultation, exact contextual identity, search, gateway and reader handoff. [Read the dated qualification record](../KU9_PRIVATE_KNOWLEDGE_CHAIN_2026-12-11.md). Reuse qualified generations; do not rebuild or publish automatically. Owner contracts and existing normative instructions retain precedence.
+<!-- koa-knowledge-update-ku9-20261211:end -->
+
+
 <!-- kOA-multilingual-resume-20261128:begin -->
 ## Reprise production multilingue — lire en premier (28 novembre 2026)
 

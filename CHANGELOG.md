@@ -8,6 +8,13 @@
 
 # Changelog
 
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+## 2026-12-11 — KU9 private qualification (documentation)
+
+- Private KU1–KU9 consultation, exact contextual identity, search, gateway and reader handoff. Documentation of private evidence, not a new software release. [Reference](docs/KU9_PRIVATE_KNOWLEDGE_CHAIN_2026-12-11.md).
+<!-- koa-knowledge-update-ku9-20261211:end -->
+
+
 ## 0.3.0-alpha.1 — 2026-10-17 — Framework v11 draft.4 et échanges diK/Kit
 
 - Verrou Framework exact révisé pour `11.0.0-draft.4` (13 fichiers : 8 schémas v11, `VERSION` et 4 outils ; contrats et validations existants conservés). 

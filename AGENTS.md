@@ -24,3 +24,7 @@ Lire le [guide de reprise daté](docs/ai/REPRISE_PRODUCTION_MULTILINGUE_2026-11-
 - Ne pas réinstaller l'overlay Kompiler historique sur une Konstellation déjà intégrée ; conserver le refus `DO_NOT_REINSTALL_EXISTING_INTEGRATION`.
 - Avant toute release : tests Node et Python avec et sans le checkout Framework épinglé, manifest SHA-256 exact, ZIP vérifié après extraction.
 - Toute modification de contrat normatif nécessite validation, nouvelle version et décision humaine ; ne jamais inventer un `exactMatch` par lexique.
+
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **KU9 private qualification — 2026-12-11:** Private KU1–KU9 consultation, exact contextual identity, search, gateway and reader handoff. [Read the dated qualification record](docs/KU9_PRIVATE_KNOWLEDGE_CHAIN_2026-12-11.md). Reuse qualified generations; do not rebuild or publish automatically. Owner contracts and existing normative instructions retain precedence.
+<!-- koa-knowledge-update-ku9-20261211:end -->

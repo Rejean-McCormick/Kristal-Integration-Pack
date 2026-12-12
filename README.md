@@ -9,6 +9,11 @@
 
 # Kristal Integration Pack
 
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **KU9 private qualification — 2026-12-11:** Private KU1–KU9 consultation, exact contextual identity, search, gateway and reader handoff. [Read the dated qualification record](docs/KU9_PRIVATE_KNOWLEDGE_CHAIN_2026-12-11.md).
+<!-- koa-knowledge-update-ku9-20261211:end -->
+
+
 **Version:** `0.3.0-alpha.1`  
 **Status:** Integration candidate — tested locally, not production-qualified  
 **Framework target:** `11.0.0-draft.4`
