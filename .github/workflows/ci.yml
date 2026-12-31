@@ -19,6 +19,8 @@ jobs:
           python-version: '3.13'
       - name: Verify JavaScript tests
         run: node --test tests/*.test.mjs
+      - name: Install pinned diK for native V6 tests
+        run: python -m pip install "dik-kristal @ git+https://github.com/Rejean-McCormick/diK.git@3bbb42f98f3694f3dd65a672e8025ae002dae037"
       - name: Verify Python tests
         run: python -m unittest discover -s tests -p 'test_*.py' -v
       - name: Check Python syntax
